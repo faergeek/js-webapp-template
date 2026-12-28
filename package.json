@@ -44,6 +44,6 @@
     "size-limit": "^14.0.0",
     "typescript": "^6.0.0",
     "webpack": "^5.64.3",
-    "webpack-cli": "^7.0.0"
+    "webpack-cli": "^8.0.0"
   }
 }
